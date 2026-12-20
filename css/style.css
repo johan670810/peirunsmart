@@ -1,3 +1,5 @@
+.hero{background:linear-gradient(rgba(10,22,40,.78),rgba(10,22,40,.78)),url('../assets/images/hero.jpg') center/cover no-repeat !important;color:#fff !important;}
+.hero h1,.hero p{color:#fff !important;}
 /* ========== PEIRUN SMART - Global Styles ========== */
 
 :root {
