@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://johan670810.github.io/peirunsmart/sitemap.xml
